@@ -28,6 +28,8 @@ jobs:
       - run: npm ci
       - name: Check skill metadata and local links
         run: npm run check:kit
+      - name: Check the NH property lookup
+        run: npm run check:property-lookup
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Smoke-test the 99 Union Square brief

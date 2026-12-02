@@ -50,6 +50,21 @@ Start with the [99 Union Square listing](https://www.loopnet.com/Listing/99-Unio
 
 Open the downloaded brief in a browser to see the map, financing breakdown, and next steps.
 
+## New Hampshire property lookup pilot
+
+Run the read-only MCP connector with Node.js 24 or newer.
+
+```sh
+npm ci
+npm run start:property-lookup
+```
+
+Connect an MCP client that can reach `http://127.0.0.1:3000/mcp` using Streamable HTTP. Ask it to look up [62 Lyme Road in Hanover](https://lmcre.com/listings/62-lyme-road-hanover-nh-for-sale/) or [99 Union Square in Milford](https://www.crexi.com/properties/1923722/new-hampshire-99-union-square). The Milford LoopNet URL and either street address also work. An unfamiliar URL prompts for the address. This pilot covers those two properties.
+
+The connector queries [NH GRANIT](https://nhgeodata.unh.edu/hosting/rest/services/Hosted/CAD_ParcelMosaic/FeatureServer/1) for a parcel ID and map location. It returns dated listing snapshots and town records alongside the live lookup. For current listing status, tax bills, and hearing decisions, follow the source links. The connector uses no model API key. During a parcel service outage, it returns the existing evidence and marks the parcel lookup as unavailable.
+
+For a remote client such as ChatGPT or Claude on the web, run the service at an HTTPS endpoint reachable by that client. Set `HOST` and `PORT` for your hosting environment. The pilot endpoint is unauthenticated, so use your host's request limits if you expose it publicly.
+
 ## What you’ll get
 
 A brief in the chat covering the building, one possible use, the money, ways to raise it, and questions about ownership and local rules. It should show where the information came from, which numbers are estimates, and what to ask a seller, tenant, lender, or lawyer.
