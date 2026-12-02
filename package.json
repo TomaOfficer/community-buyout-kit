@@ -2,6 +2,8 @@
   "name": "community-buyout-kit",
   "private": true,
   "scripts": {
+    "start:property-lookup": "node connector/server.mjs",
+    "check:property-lookup": "node --test scripts/check-property-lookup.mjs",
     "check:kit": "node scripts/check-kit.mjs",
     "check:brief": "node scripts/check-brief.mjs"
   },
@@ -9,5 +11,9 @@
     "markdown-it": "15.0.3",
     "playwright": "1.60.0",
     "yaml": "2.9.1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
   }
 }

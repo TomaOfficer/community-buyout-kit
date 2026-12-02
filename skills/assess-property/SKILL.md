@@ -8,6 +8,8 @@ Start with the listing, attachments, address, or description the user already pr
 
 ## Gather evidence against the goal
 
+If the NH property lookup connector is available, try it for the Hanover or Milford pilot properties. Use the parcel match and links as dated evidence. Treat the listing snapshots as marketing and the hearing notices as records of applications. If the connector has no match or is unavailable, continue with the evidence you have.
+
 Before asking the user to upload private records to an AI app, remind them to redact personal and confidential information. Offer to work from a redacted excerpt or summary.
 
 Confirm the property's identity before combining sources. Check sale status and asking price, current use and occupancy, known deadlines, and the leases, income, expenses, or condition details that matter to the goal. Attribute claims to their sources with dates. Keep historical marketing, current confirmation, user reports, and assumptions distinct. Preserve conflicts and say what could resolve them. An inactive listing alone establishes neither a sale nor current availability.
